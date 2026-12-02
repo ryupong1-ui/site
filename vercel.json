@@ -1,7 +1,7 @@
 {
   "rewrites": [
     {
-      "source": "/XPDeveloper/Templace/ครูนาศิลป์",
+      "source": "/XPDeveloper/Templace/Nasilp",
       "destination": "01.html"
     }
   ]
