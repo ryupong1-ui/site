@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/XPDeveloper/Templace/ครูนาศิลป์",
+      "destination": "01.html"
+    }
+  ]
+}
